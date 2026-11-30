@@ -1,0 +1,29 @@
+basartuncay.github.io — Tüm Hakları Saklıdır / All Rights Reserved
+
+Copyright (c) 2026 Başar Tuncay.
+
+TÜRKÇE
+
+1. Bu depodaki ve bu sitedeki kod (HTML, CSS, JavaScript), görsel tasarım, animasyonlar,
+   metinler, görseller ve videolar ("İçerik") Başar Tuncay'a aittir. Hiçbir lisans verilmemiştir.
+2. İçeriği yalnızca siteyi bir tarayıcıda görüntülemek için kullanabilirsiniz. Önceden yazılı izin
+   olmadan İçeriği veya içerikte görünen tasarımı, efektleri ve işleyişi kopyalamak, çoğaltmak,
+   değiştirmek, türev eser oluşturmak, yayımlamak, dağıtmak, satmak veya yapay zekâ / makine
+   öğrenmesi eğitiminde kullanmak yasaktır.
+3. Üçüncü taraf dosyalar kendi lisanslarına tabidir ve bu lisansın kapsamı dışındadır:
+   - assets/vendor/three-0.187.0/ — three.js, MIT Lisansı (aynı klasördeki LICENSE dosyası)
+   - assets/fonts/ içindeki yazı tipleri — SIL Open Font License 1.1 (aynı klasördeki OFL-*.txt dosyaları)
+4. İzin talepleri için: https://github.com/basartuncay
+
+ENGLISH
+
+1. The code (HTML, CSS, JavaScript), visual design, animations, text, images and videos in this
+   repository and on this site (the "Content") belong to Başar Tuncay. No licence is granted.
+2. You may use the Content only to view the site in a web browser. Without prior written permission
+   you may not copy, reproduce, modify, create derivative works from, publish, distribute or sell the
+   Content, or the design, effects and behaviour shown in it, or use it to train AI / machine-learning
+   models.
+3. Third-party files keep their own licences and are not covered by this notice:
+   - assets/vendor/three-0.187.0/ — three.js, MIT License (LICENSE file in that folder)
+   - fonts in assets/fonts/ — SIL Open Font License 1.1 (OFL-*.txt files in that folder)
+4. Permission requests: https://github.com/basartuncay
